@@ -21,3 +21,19 @@ function task1() {
     let result = weather(inputDate)
 
     document.getElementById("result").innerHTML = result }
+
+
+
+function isPerfectSquare(arg) {
+    let num = Number(arg)
+    let root = Math.sqrt(num)
+
+    if (Number.isInteger(root)) {
+        return "Integer " + num + " is Perfect Square" }
+    else {
+        return "Integer " + num + " is NOT Perfect Square" } }
+
+function task2() {
+    let inputNum = document.getElementById("number").value
+    let result = isPerfectSquare(inputNum)
+    document.getElementById("result2").innerHTML = result }
